@@ -1,0 +1,2 @@
+signal power:100W
+Noise power: 5W
